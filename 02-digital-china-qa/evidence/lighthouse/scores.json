@@ -1,0 +1,76 @@
+{
+  "home-desktop": {
+    "fetchTime": "2026-12-08T13:43:43.929Z",
+    "lighthouseVersion": "12.6.0",
+    "formFactor": "desktop",
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "requestLatencyMs": 0,
+      "downloadThroughputKbps": 0,
+      "uploadThroughputKbps": 0,
+      "cpuSlowdownMultiplier": 1
+    },
+    "screenEmulation": {
+      "mobile": false,
+      "width": 1350,
+      "height": 940,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "benchmarkIndex": 3614.5,
+    "scores": {
+      "performance": 86,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 61
+    },
+    "metrics": {
+      "first-contentful-paint": "1.7\u00a0s",
+      "largest-contentful-paint": "1.7\u00a0s",
+      "speed-index": "1.7\u00a0s",
+      "total-blocking-time": "0\u00a0ms",
+      "cumulative-layout-shift": "0.011",
+      "interactive": "1.7\u00a0s",
+      "server-response-time": "Root document took 250\u00a0ms"
+    }
+  },
+  "home-mobile": {
+    "fetchTime": "2026-12-08T13:45:23.042Z",
+    "lighthouseVersion": "12.6.0",
+    "formFactor": "mobile",
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 2,
+      "disabled": false
+    },
+    "benchmarkIndex": 3835.5,
+    "scores": {
+      "performance": 78,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 61
+    },
+    "metrics": {
+      "first-contentful-paint": "4.0\u00a0s",
+      "largest-contentful-paint": "4.0\u00a0s",
+      "speed-index": "4.0\u00a0s",
+      "total-blocking-time": "0\u00a0ms",
+      "cumulative-layout-shift": "0",
+      "interactive": "4.0\u00a0s",
+      "server-response-time": "Root document took 260\u00a0ms"
+    }
+  }
+}

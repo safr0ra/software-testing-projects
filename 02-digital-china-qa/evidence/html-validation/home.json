@@ -1,0 +1,210 @@
+[
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ".</title>\n<meta name='robots' content='noindex, nofollow' />\n<link",
+    "lastLine": 7,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ollow' />\n<link rel='dns-prefetch' href='//fonts.googleapis.com' />\n<link",
+    "lastLine": 8,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "s.com' />\n<link rel=\"alternate\" title=\"oEmbed (JSON)\" type=\"application/json+oembed\" href=\"https://arina.vt25.ee/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farin",
+    "lastLine": 9,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ee%2F\" />\n<link rel=\"alternate\" title=\"oEmbed (XML)\" type=\"text/xml+oembed\" href=\"https://arina.vt25.ee/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farina.vt25.ee",
+    "lastLine": 10,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "</style>\n\n<link rel='stylesheet' id='digital-china-fonts-css' href='https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,40",
+    "lastLine": 47,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "='all' />\n<link rel='stylesheet' id='digital-china-main-css' href='https://arina.vt25.ee/wp-content/themes/digital-china/assets/css/main.css?ver=1.8.7' media='a",
+    "lastLine": 48,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "='all' />\n<link rel=\"https://api.w.org/\" href=\"https://arina.vt25.ee/wp-json/\" /><link ",
+    "lastLine": 49,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "-json/\" /><link rel=\"alternate\" title=\"JSON\" type=\"application/json\" href=\"https://arina.vt25.ee/wp-json/wp/v2/pages/9\" /><link ",
+    "lastLine": 49,
+    "firstColumn": 72
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ages/9\" /><link rel=\"EditURI\" type=\"application/rsd+xml\" title=\"RSD\" href=\"https://arina.vt25.ee/xmlrpc.php?rsd\" />\n<meta",
+    "lastLine": 49,
+    "firstColumn": 184
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "p?rsd\" />\n<meta name=\"generator\" content=\"WordPress 7.1.5\" />\n<link",
+    "lastLine": 50,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "7.1.5\" />\n<link rel=\"canonical\" href=\"https://arina.vt25.ee/\" />\n<link",
+    "lastLine": 51,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "5.ee/\" />\n<link rel='shortlink' href='https://arina.vt25.ee/' />\n</hea",
+    "lastLine": 52,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "div>\n\t\t\t\t\t<img class=\"hero-home__photo\" src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/top.jpg\" alt=\"\" decoding=\"async\" loading=\"eager\" fetch",
+    "lastLine": 142,
+    "firstColumn": 6
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/luckycats.jpg\" alt=\"Lucky cats in a Chinese shop window\" decoding=\"async\" loadi",
+    "lastLine": 171,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "ection>\n\n\t<section class=\"section intro-section has-wash\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/mountains.jpg&quo",
+    "lastLine": 168,
+    "firstColumn": 2
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 40%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/writings.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 202,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":62% 48%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/mythology.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 211,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 32%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/statues.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 220,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 32%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/chinesenewyear.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 229,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 20%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/clothings.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 238,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 24%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/beliefsss.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 247,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 40%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/places1.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 256,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 70%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/pandaas.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 265,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 40%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/tech1.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 274,
+    "firstColumn": 64
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/painting1.jpg\" alt=\"Traditional Chinese landscape painting\" decoding=\"async\" lo",
+    "lastLine": 290,
+    "firstColumn": 12
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "ection>\n\n\t<section class=\"section quote-section has-wash\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/background002.jpg",
+    "lastLine": 308,
+    "firstColumn": 2
+  }
+]

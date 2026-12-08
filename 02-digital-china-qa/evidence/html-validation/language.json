@@ -1,0 +1,362 @@
+[
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "a</title>\n<meta name='robots' content='noindex, nofollow' />\n<link",
+    "lastLine": 7,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ollow' />\n<link rel='dns-prefetch' href='//fonts.googleapis.com' />\n<link",
+    "lastLine": 8,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "s.com' />\n<link rel=\"alternate\" title=\"oEmbed (JSON)\" type=\"application/json+oembed\" href=\"https://arina.vt25.ee/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farin",
+    "lastLine": 9,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ge%2F\" />\n<link rel=\"alternate\" title=\"oEmbed (XML)\" type=\"text/xml+oembed\" href=\"https://arina.vt25.ee/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farina.vt25.ee",
+    "lastLine": 10,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "</style>\n\n<link rel='stylesheet' id='digital-china-fonts-css' href='https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,40",
+    "lastLine": 47,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "='all' />\n<link rel='stylesheet' id='digital-china-main-css' href='https://arina.vt25.ee/wp-content/themes/digital-china/assets/css/main.css?ver=1.8.7' media='a",
+    "lastLine": 48,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "='all' />\n<link rel=\"https://api.w.org/\" href=\"https://arina.vt25.ee/wp-json/\" /><link ",
+    "lastLine": 49,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "-json/\" /><link rel=\"alternate\" title=\"JSON\" type=\"application/json\" href=\"https://arina.vt25.ee/wp-json/wp/v2/pages/10\" /><link ",
+    "lastLine": 49,
+    "firstColumn": 72
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ges/10\" /><link rel=\"EditURI\" type=\"application/rsd+xml\" title=\"RSD\" href=\"https://arina.vt25.ee/xmlrpc.php?rsd\" />\n<meta",
+    "lastLine": 49,
+    "firstColumn": 185
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "p?rsd\" />\n<meta name=\"generator\" content=\"WordPress 7.1.5\" />\n<link",
+    "lastLine": 50,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "7.1.5\" />\n<link rel=\"canonical\" href=\"https://arina.vt25.ee/language/\" />\n<link",
+    "lastLine": 51,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "uage/\" />\n<link rel='shortlink' href='https://arina.vt25.ee/?p=10' />\n</hea",
+    "lastLine": 52,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "0%\">\n\t\t\t\t\t<img class=\"hero-inner__img\" src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/calligraphy002.jpg\" alt=\"\" decoding=\"async\" loading=\"ea",
+    "lastLine": 139,
+    "firstColumn": 6
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ia\">\n\t\t\t\t\t<img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/writing.jpg\" alt=\"Brush, ink, paper and inkstone, the tools of Chinese calligra",
+    "lastLine": 155,
+    "firstColumn": 6
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "=\"main\">\n\t<section class=\"section intro-section has-wash\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/writing2.jpg&quot",
+    "lastLine": 152,
+    "firstColumn": 2
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "ection>\n\n\t<section class=\"section has-wash\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/blossoms.jpg&quot;)\">\n\t\t<di",
+    "lastLine": 170,
+    "firstColumn": 2
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 195,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 201,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 207,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 213,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 219,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "ection>\n\n\t<section class=\"section is-solid\">\n\t\t<di",
+    "lastLine": 190,
+    "firstColumn": 2
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 233,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 238,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 243,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 248,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 253,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 258,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 263,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 268,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 273,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 278,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 283,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 288,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 293,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 298,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 303,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Article lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all articles.",
+    "extract": "\n\t\t\t\t\t\t\t\t\t<article class=\"speak-card\" data-reveal>\n\t\t\t\t\t",
+    "lastLine": 308,
+    "firstColumn": 10
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "ection>\n\n\t<section class=\"section has-wash\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/window.jpg&quot;)\">\n\t\t<di",
+    "lastLine": 229,
+    "firstColumn": 2
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/calligraphy003.jpg\" alt=\"Chinese characters written with a brush on paper\" deco",
+    "lastLine": 325,
+    "firstColumn": 21
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/calligraphy004.jpg\" alt=\"Chinese characters written with a brush on paper\" deco",
+    "lastLine": 326,
+    "firstColumn": 26
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/calligraphy005.jpg\" alt=\"Chinese characters written with a brush on paper\" deco",
+    "lastLine": 327,
+    "firstColumn": 26
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/%20-12.jpg\" alt=\"Chinese characters written with a brush on paper\" decoding=\"as",
+    "lastLine": 328,
+    "firstColumn": 26
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "ection>\n\n\t<section class=\"section intro-section has-wash\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/calligraphy_fon.j",
+    "lastLine": 318,
+    "firstColumn": 2
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "section>\n\t<section class=\"section quote-section has-wash\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/Gateway.jpg&quot;",
+    "lastLine": 374,
+    "firstColumn": 2
+  }
+]

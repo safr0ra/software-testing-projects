@@ -1,0 +1,42 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "responseStart": 146,
+    "domContentLoaded": 210,
+    "load": 210,
+    "transferSize": 10927,
+    "encodedBodySize": 10627,
+    "decodedBodySize": 39971
+  },
+  {
+    "path": "/language/",
+    "status": 200,
+    "responseStart": 154,
+    "domContentLoaded": 216,
+    "load": 221,
+    "transferSize": 11920,
+    "encodedBodySize": 11620,
+    "decodedBodySize": 52905
+  },
+  {
+    "path": "/modern/",
+    "status": 200,
+    "responseStart": 153,
+    "domContentLoaded": 165,
+    "load": 284,
+    "transferSize": 10980,
+    "encodedBodySize": 10680,
+    "decodedBodySize": 41172
+  },
+  {
+    "path": "/landmarks/",
+    "status": 200,
+    "responseStart": 151,
+    "domContentLoaded": 221,
+    "load": 221,
+    "transferSize": 11775,
+    "encodedBodySize": 11475,
+    "decodedBodySize": 44154
+  }
+]
