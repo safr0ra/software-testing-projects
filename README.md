@@ -18,6 +18,11 @@ A collection of academic assignments focused on software testing and web quality
 - Equivalence Partitioning Fundamentals
 - Positive and Negative Testing
 
+## Projects
+
+- [01 Career Tracker QA](./01-career-tracker-qa/)
+- [02 Digital China QA](./02-digital-china-qa/) — case study of the live site at https://arina.vt25.ee/
+
 ## Project Areas
 
 - Website validation

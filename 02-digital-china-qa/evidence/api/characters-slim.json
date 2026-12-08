@@ -1,0 +1,575 @@
+{
+  "count": 70,
+  "fields": [
+    "hanzi",
+    "pinyin",
+    "meaning",
+    "example",
+    "examplePinyin",
+    "exampleEn"
+  ],
+  "missing": [],
+  "duplicateHanzi": [],
+  "characters": [
+    {
+      "hanzi": "山",
+      "pinyin": "shān",
+      "meaning": "mountain",
+      "example": "高山",
+      "examplePinyin": "gāo shān",
+      "exampleEn": "high mountain"
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaning": "water",
+      "example": "水果",
+      "examplePinyin": "shuǐguǒ",
+      "exampleEn": "fruit"
+    },
+    {
+      "hanzi": "火",
+      "pinyin": "huǒ",
+      "meaning": "fire",
+      "example": "火车",
+      "examplePinyin": "huǒchē",
+      "exampleEn": "train"
+    },
+    {
+      "hanzi": "土",
+      "pinyin": "tǔ",
+      "meaning": "earth / soil",
+      "example": "土地",
+      "examplePinyin": "tǔdì",
+      "exampleEn": "land"
+    },
+    {
+      "hanzi": "木",
+      "pinyin": "mù",
+      "meaning": "wood / tree",
+      "example": "树木",
+      "examplePinyin": "shùmù",
+      "exampleEn": "trees"
+    },
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "meaning": "sun / day",
+      "example": "日出",
+      "examplePinyin": "rìchū",
+      "exampleEn": "sunrise"
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "meaning": "moon / month",
+      "example": "月亮",
+      "examplePinyin": "yuèliang",
+      "exampleEn": "the moon"
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "person",
+      "example": "人民",
+      "examplePinyin": "rénmín",
+      "exampleEn": "the people"
+    },
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "meaning": "sky / heaven",
+      "example": "天气",
+      "examplePinyin": "tiānqì",
+      "exampleEn": "weather"
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "dì",
+      "meaning": "earth / ground",
+      "example": "地方",
+      "examplePinyin": "dìfang",
+      "exampleEn": "place"
+    },
+    {
+      "hanzi": "中",
+      "pinyin": "zhōng",
+      "meaning": "middle / China",
+      "example": "中国",
+      "examplePinyin": "Zhōngguó",
+      "exampleEn": "China"
+    },
+    {
+      "hanzi": "国",
+      "pinyin": "guó",
+      "meaning": "country",
+      "example": "国家",
+      "examplePinyin": "guójiā",
+      "exampleEn": "nation"
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "meaning": "big",
+      "example": "大学",
+      "examplePinyin": "dàxué",
+      "exampleEn": "university"
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "meaning": "small",
+      "example": "小孩",
+      "examplePinyin": "xiǎohái",
+      "exampleEn": "child"
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "meaning": "good",
+      "example": "你好",
+      "examplePinyin": "nǐ hǎo",
+      "exampleEn": "hello"
+    },
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "meaning": "love",
+      "example": "我爱你",
+      "examplePinyin": "wǒ ài nǐ",
+      "exampleEn": "I love you"
+    },
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "meaning": "home / family",
+      "example": "回家",
+      "examplePinyin": "huí jiā",
+      "exampleEn": "to go home"
+    },
+    {
+      "hanzi": "学",
+      "pinyin": "xué",
+      "meaning": "to study",
+      "example": "学生",
+      "examplePinyin": "xuésheng",
+      "exampleEn": "student"
+    },
+    {
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "meaning": "life / to be born",
+      "example": "生活",
+      "examplePinyin": "shēnghuó",
+      "exampleEn": "life / livelihood"
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "meaning": "book",
+      "example": "看书",
+      "examplePinyin": "kàn shū",
+      "exampleEn": "to read a book"
+    },
+    {
+      "hanzi": "字",
+      "pinyin": "zì",
+      "meaning": "character / word",
+      "example": "汉字",
+      "examplePinyin": "Hànzì",
+      "exampleEn": "Chinese character"
+    },
+    {
+      "hanzi": "语",
+      "pinyin": "yǔ",
+      "meaning": "language",
+      "example": "汉语",
+      "examplePinyin": "Hànyǔ",
+      "exampleEn": "Chinese language"
+    },
+    {
+      "hanzi": "文",
+      "pinyin": "wén",
+      "meaning": "writing / culture",
+      "example": "文化",
+      "examplePinyin": "wénhuà",
+      "exampleEn": "culture"
+    },
+    {
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "meaning": "tea",
+      "example": "喝茶",
+      "examplePinyin": "hē chá",
+      "exampleEn": "to drink tea"
+    },
+    {
+      "hanzi": "龙",
+      "pinyin": "lóng",
+      "meaning": "dragon",
+      "example": "龙舟",
+      "examplePinyin": "lóngzhōu",
+      "exampleEn": "dragon boat"
+    },
+    {
+      "hanzi": "凤",
+      "pinyin": "fèng",
+      "meaning": "phoenix",
+      "example": "凤凰",
+      "examplePinyin": "fènghuáng",
+      "exampleEn": "phoenix"
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "meaning": "flower",
+      "example": "花园",
+      "examplePinyin": "huāyuán",
+      "exampleEn": "garden"
+    },
+    {
+      "hanzi": "春",
+      "pinyin": "chūn",
+      "meaning": "spring",
+      "example": "春天",
+      "examplePinyin": "chūntiān",
+      "exampleEn": "springtime"
+    },
+    {
+      "hanzi": "夏",
+      "pinyin": "xià",
+      "meaning": "summer",
+      "example": "夏天",
+      "examplePinyin": "xiàtiān",
+      "exampleEn": "summer"
+    },
+    {
+      "hanzi": "秋",
+      "pinyin": "qiū",
+      "meaning": "autumn",
+      "example": "中秋",
+      "examplePinyin": "Zhōngqiū",
+      "exampleEn": "Mid-Autumn"
+    },
+    {
+      "hanzi": "冬",
+      "pinyin": "dōng",
+      "meaning": "winter",
+      "example": "冬天",
+      "examplePinyin": "dōngtiān",
+      "exampleEn": "winter"
+    },
+    {
+      "hanzi": "风",
+      "pinyin": "fēng",
+      "meaning": "wind",
+      "example": "风景",
+      "examplePinyin": "fēngjǐng",
+      "exampleEn": "scenery"
+    },
+    {
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "meaning": "rain",
+      "example": "下雨",
+      "examplePinyin": "xià yǔ",
+      "exampleEn": "to rain"
+    },
+    {
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "meaning": "snow",
+      "example": "下雪",
+      "examplePinyin": "xià xuě",
+      "exampleEn": "to snow"
+    },
+    {
+      "hanzi": "云",
+      "pinyin": "yún",
+      "meaning": "cloud",
+      "example": "白云",
+      "examplePinyin": "bái yún",
+      "exampleEn": "white cloud"
+    },
+    {
+      "hanzi": "江",
+      "pinyin": "jiāng",
+      "meaning": "river",
+      "example": "长江",
+      "examplePinyin": "Cháng Jiāng",
+      "exampleEn": "the Yangtze River"
+    },
+    {
+      "hanzi": "河",
+      "pinyin": "hé",
+      "meaning": "river",
+      "example": "黄河",
+      "examplePinyin": "Huáng Hé",
+      "exampleEn": "the Yellow River"
+    },
+    {
+      "hanzi": "海",
+      "pinyin": "hǎi",
+      "meaning": "sea",
+      "example": "上海",
+      "examplePinyin": "Shànghǎi",
+      "exampleEn": "Shanghai"
+    },
+    {
+      "hanzi": "京",
+      "pinyin": "jīng",
+      "meaning": "capital",
+      "example": "北京",
+      "examplePinyin": "Běijīng",
+      "exampleEn": "Beijing"
+    },
+    {
+      "hanzi": "城",
+      "pinyin": "chéng",
+      "meaning": "city / wall",
+      "example": "长城",
+      "examplePinyin": "Chángchéng",
+      "exampleEn": "the Great Wall"
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "door / gate",
+      "example": "门口",
+      "examplePinyin": "ménkǒu",
+      "exampleEn": "doorway"
+    },
+    {
+      "hanzi": "路",
+      "pinyin": "lù",
+      "meaning": "road",
+      "example": "走路",
+      "examplePinyin": "zǒu lù",
+      "exampleEn": "to walk"
+    },
+    {
+      "hanzi": "车",
+      "pinyin": "chē",
+      "meaning": "vehicle",
+      "example": "开车",
+      "examplePinyin": "kāi chē",
+      "exampleEn": "to drive"
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaning": "to open",
+      "example": "开门",
+      "examplePinyin": "kāi mén",
+      "exampleEn": "to open a door"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "meaning": "to come",
+      "example": "过来",
+      "examplePinyin": "guò lái",
+      "exampleEn": "to come over"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "meaning": "to go",
+      "example": "去年",
+      "examplePinyin": "qùnián",
+      "exampleEn": "last year"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "meaning": "to look / to see",
+      "example": "看见",
+      "examplePinyin": "kànjiàn",
+      "exampleEn": "to see"
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "meaning": "to listen",
+      "example": "听音乐",
+      "examplePinyin": "tīng yīnyuè",
+      "exampleEn": "to listen to music"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "meaning": "to speak",
+      "example": "说话",
+      "examplePinyin": "shuōhuà",
+      "exampleEn": "to talk"
+    },
+    {
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "meaning": "to write",
+      "example": "写字",
+      "examplePinyin": "xiě zì",
+      "exampleEn": "to write characters"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning": "to eat",
+      "example": "吃饭",
+      "examplePinyin": "chī fàn",
+      "exampleEn": "to eat a meal"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "meaning": "to drink",
+      "example": "喝茶",
+      "examplePinyin": "hē chá",
+      "exampleEn": "to drink tea"
+    },
+    {
+      "hanzi": "心",
+      "pinyin": "xīn",
+      "meaning": "heart / mind",
+      "example": "开心",
+      "examplePinyin": "kāixīn",
+      "exampleEn": "happy"
+    },
+    {
+      "hanzi": "力",
+      "pinyin": "lì",
+      "meaning": "strength",
+      "example": "努力",
+      "examplePinyin": "nǔlì",
+      "exampleEn": "to work hard"
+    },
+    {
+      "hanzi": "明",
+      "pinyin": "míng",
+      "meaning": "bright / tomorrow",
+      "example": "明天",
+      "examplePinyin": "míngtiān",
+      "exampleEn": "tomorrow"
+    },
+    {
+      "hanzi": "光",
+      "pinyin": "guāng",
+      "meaning": "light",
+      "example": "阳光",
+      "examplePinyin": "yángguāng",
+      "exampleEn": "sunlight"
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "meaning": "and / harmony",
+      "example": "和平",
+      "examplePinyin": "hépíng",
+      "exampleEn": "peace"
+    },
+    {
+      "hanzi": "平",
+      "pinyin": "píng",
+      "meaning": "flat / peace",
+      "example": "平安",
+      "examplePinyin": "píng'ān",
+      "exampleEn": "safe and well"
+    },
+    {
+      "hanzi": "安",
+      "pinyin": "ān",
+      "meaning": "peace / safety",
+      "example": "安静",
+      "examplePinyin": "ānjìng",
+      "exampleEn": "quiet"
+    },
+    {
+      "hanzi": "福",
+      "pinyin": "fú",
+      "meaning": "blessing / good fortune",
+      "example": "幸福",
+      "examplePinyin": "xìngfú",
+      "exampleEn": "happiness"
+    },
+    {
+      "hanzi": "寿",
+      "pinyin": "shòu",
+      "meaning": "longevity",
+      "example": "长寿",
+      "examplePinyin": "chángshòu",
+      "exampleEn": "long life"
+    },
+    {
+      "hanzi": "金",
+      "pinyin": "jīn",
+      "meaning": "gold / metal",
+      "example": "黄金",
+      "examplePinyin": "huángjīn",
+      "exampleEn": "gold"
+    },
+    {
+      "hanzi": "玉",
+      "pinyin": "yù",
+      "meaning": "jade",
+      "example": "玉石",
+      "examplePinyin": "yùshí",
+      "exampleEn": "jade stone"
+    },
+    {
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "meaning": "red",
+      "example": "红茶",
+      "examplePinyin": "hóngchá",
+      "exampleEn": "black tea (literally “red tea”)"
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "meaning": "white",
+      "example": "白天",
+      "examplePinyin": "báitiān",
+      "exampleEn": "daytime"
+    },
+    {
+      "hanzi": "黑",
+      "pinyin": "hēi",
+      "meaning": "black",
+      "example": "黑夜",
+      "examplePinyin": "hēiyè",
+      "exampleEn": "night"
+    },
+    {
+      "hanzi": "友",
+      "pinyin": "yǒu",
+      "meaning": "friend",
+      "example": "朋友",
+      "examplePinyin": "péngyou",
+      "exampleEn": "friend"
+    },
+    {
+      "hanzi": "师",
+      "pinyin": "shī",
+      "meaning": "teacher",
+      "example": "老师",
+      "examplePinyin": "lǎoshī",
+      "exampleEn": "teacher"
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "meaning": "year",
+      "example": "新年",
+      "examplePinyin": "xīnnián",
+      "exampleEn": "new year"
+    },
+    {
+      "hanzi": "时",
+      "pinyin": "shí",
+      "meaning": "time / hour",
+      "example": "时间",
+      "examplePinyin": "shíjiān",
+      "exampleEn": "time"
+    }
+  ]
+}

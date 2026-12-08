@@ -1,0 +1,338 @@
+[
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "a</title>\n<meta name='robots' content='noindex, nofollow' />\n<link",
+    "lastLine": 7,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ollow' />\n<link rel='dns-prefetch' href='//fonts.googleapis.com' />\n<link",
+    "lastLine": 8,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "s.com' />\n<link rel=\"alternate\" title=\"oEmbed (JSON)\" type=\"application/json+oembed\" href=\"https://arina.vt25.ee/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farin",
+    "lastLine": 9,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "rn%2F\" />\n<link rel=\"alternate\" title=\"oEmbed (XML)\" type=\"text/xml+oembed\" href=\"https://arina.vt25.ee/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farina.vt25.ee",
+    "lastLine": 10,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "</style>\n\n<link rel='stylesheet' id='digital-china-fonts-css' href='https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,40",
+    "lastLine": 47,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "='all' />\n<link rel='stylesheet' id='digital-china-main-css' href='https://arina.vt25.ee/wp-content/themes/digital-china/assets/css/main.css?ver=1.8.7' media='a",
+    "lastLine": 48,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "='all' />\n<link rel=\"https://api.w.org/\" href=\"https://arina.vt25.ee/wp-json/\" /><link ",
+    "lastLine": 49,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "-json/\" /><link rel=\"alternate\" title=\"JSON\" type=\"application/json\" href=\"https://arina.vt25.ee/wp-json/wp/v2/pages/18\" /><link ",
+    "lastLine": 49,
+    "firstColumn": 72
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "ges/18\" /><link rel=\"EditURI\" type=\"application/rsd+xml\" title=\"RSD\" href=\"https://arina.vt25.ee/xmlrpc.php?rsd\" />\n<meta",
+    "lastLine": 49,
+    "firstColumn": 185
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "p?rsd\" />\n<meta name=\"generator\" content=\"WordPress 7.1.5\" />\n<link",
+    "lastLine": 50,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "7.1.5\" />\n<link rel=\"canonical\" href=\"https://arina.vt25.ee/modern/\" />\n<link",
+    "lastLine": 51,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "dern/\" />\n<link rel='shortlink' href='https://arina.vt25.ee/?p=18' />\n</hea",
+    "lastLine": 52,
+    "firstColumn": 1
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": "2%\">\n\t\t\t\t\t<img class=\"hero-inner__img\" src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/modernchina.jpg\" alt=\"\" decoding=\"async\" loading=\"eager",
+    "lastLine": 139,
+    "firstColumn": 6
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "=\"main\">\n\t<section class=\"section has-wash has-wash--dark\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/China%20%F0%9F%8",
+    "lastLine": 152,
+    "firstColumn": 2
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "Bad value “button” for attribute “role” on element “article”.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<article class=\"explore-card\" data-dialog-open data-reveal role=\"button\" tabindex=\"0\">\n\t\t<di",
+    "lastLine": 168,
+    "firstColumn": 11
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 40%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/Night%20lights%20of%20Shanghai%20%E2%9C%A8%F0%9F%8C%83.jpg\" alt=\"\" decoding=\"as",
+    "lastLine": 169,
+    "firstColumn": 64
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The element “h3” must not appear as a descendant of an element with the attribute “role=button”.",
+    "extract": "an>\n\t\t\t\t\t\t<h3>Cities",
+    "lastLine": 172,
+    "firstColumn": 7
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The element “h3” must not appear as a descendant of an element with the attribute “role=button”.",
+    "extract": "ic-modal\"><h3>Cities",
+    "lastLine": 177,
+    "firstColumn": 29
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 40%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/Night%20lights%20of%20Shanghai%20%E2%9C%A8%F0%9F%8C%83.jpg\" alt=\"\" decoding=\"as",
+    "lastLine": 177,
+    "firstColumn": 152
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 35%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/Shanghai.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 177,
+    "firstColumn": 390
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "Bad value “button” for attribute “role” on element “article”.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<article class=\"explore-card\" data-dialog-open data-reveal role=\"button\" tabindex=\"0\">\n\t\t<di",
+    "lastLine": 179,
+    "firstColumn": 11
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 45%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/train%20in%20chongqing.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 180,
+    "firstColumn": 64
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The element “h3” must not appear as a descendant of an element with the attribute “role=button”.",
+    "extract": "an>\n\t\t\t\t\t\t<h3>High-s",
+    "lastLine": 183,
+    "firstColumn": 7
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The element “h3” must not appear as a descendant of an element with the attribute “role=button”.",
+    "extract": "ic-modal\"><h3>High-s",
+    "lastLine": 188,
+    "firstColumn": 29
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 45%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/train%20in%20chongqing.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 188,
+    "firstColumn": 161
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 35%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/Shanghai.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 188,
+    "firstColumn": 367
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "Bad value “button” for attribute “role” on element “article”.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<article class=\"explore-card\" data-dialog-open data-reveal role=\"button\" tabindex=\"0\">\n\t\t<di",
+    "lastLine": 190,
+    "firstColumn": 11
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 28%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/China%27s%20%27Big%20Brother%27%20surveillance%20technology%20isn%27t%20nearly%",
+    "lastLine": 191,
+    "firstColumn": 64
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The element “h3” must not appear as a descendant of an element with the attribute “role=button”.",
+    "extract": "an>\n\t\t\t\t\t\t<h3>Techno",
+    "lastLine": 194,
+    "firstColumn": 7
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The element “h3” must not appear as a descendant of an element with the attribute “role=button”.",
+    "extract": "ic-modal\"><h3>Techno",
+    "lastLine": 199,
+    "firstColumn": 29
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 28%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/China%27s%20%27Big%20Brother%27%20surveillance%20technology%20isn%27t%20nearly%",
+    "lastLine": 199,
+    "firstColumn": 156
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 35%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/China%F0%9F%87%A8%F0%9F%87%B3.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></d",
+    "lastLine": 199,
+    "firstColumn": 487
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "Bad value “button” for attribute “role” on element “article”.",
+    "extract": "\t\t\t\t\t\t\t\t\t\t<article class=\"explore-card\" data-dialog-open data-reveal role=\"button\" tabindex=\"0\">\n\t\t<di",
+    "lastLine": 201,
+    "firstColumn": 11
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 28%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/Here%27s%20why%20NASA%20won%27t%20work%20with%20China%20to%20explore%20space.jp",
+    "lastLine": 202,
+    "firstColumn": 64
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The element “h3” must not appear as a descendant of an element with the attribute “role=button”.",
+    "extract": "an>\n\t\t\t\t\t\t<h3>Space<",
+    "lastLine": 205,
+    "firstColumn": 7
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The element “h3” must not appear as a descendant of an element with the attribute “role=button”.",
+    "extract": "ic-modal\"><h3>Space ",
+    "lastLine": 210,
+    "firstColumn": 29
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 28%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/Here%27s%20why%20NASA%20won%27t%20work%20with%20China%20to%20explore%20space.jp",
+    "lastLine": 210,
+    "firstColumn": 151
+  },
+  {
+    "type": "info",
+    "subtype": null,
+    "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+    "extract": ":50% 28%\"><img src=\"https://arina.vt25.ee/wp-content/themes/digital-china/photos/tower.jpg\" alt=\"\" decoding=\"async\" loading=\"lazy\" /></div>",
+    "lastLine": 210,
+    "firstColumn": 411
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "ection>\n\n\t<section class=\"section is-solid is-solid--dark\">\n\t\t<di",
+    "lastLine": 165,
+    "firstColumn": 2
+  },
+  {
+    "type": "info",
+    "subtype": "warning",
+    "message": "Section lacks heading. Consider using “h2”-“h6” elements to add identifying headings to all sections, or else use a “div” element instead for any cases where no heading is needed.",
+    "extract": "section>\n\t<section class=\"section quote-section has-wash\" style=\"--wash:url(&quot;https://arina.vt25.ee/wp-content/themes/digital-china/photos/tower.jpg&quot;)\"",
+    "lastLine": 329,
+    "firstColumn": 2
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "Every active “role=tab” element must have a corresponding “role=tabpanel” element.",
+    "extract": "\">\n\t\t\t\t\t\t\t<button\n\t\t\t\t\ttype=\"button\"\n\t\t\t\t\trole=\"tab\"\n\t\t\t\t\tclass=\"is-active\"\n\t\t\t\t\taria-selected=\"true\"\n\t\t\t\t\tdata-weather-city\n\t\t\t\t\tdata-name=\"Shanghai\"\n\t\t\t\t\tdata",
+    "lastLine": 233,
+    "firstColumn": 8
+  },
+  {
+    "type": "error",
+    "subtype": null,
+    "message": "The heading “h3” (with computed level 3) follows the heading “h1” (with computed level 1), skipping 1 heading level.",
+    "extract": "an>\n\t\t\t\t\t\t<h3>Cities",
+    "lastLine": 172,
+    "firstColumn": 7
+  }
+]

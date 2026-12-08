@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "bytes": 5543,
+  "type": "FeatureCollection",
+  "featureCount": 1,
+  "firstGeometry": "MultiPolygon"
+}

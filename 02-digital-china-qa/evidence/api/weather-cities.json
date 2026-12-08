@@ -1,0 +1,128 @@
+[
+  {
+    "city": "Shanghai",
+    "status": 200,
+    "temp": 9.2,
+    "code_w": 51,
+    "time": "2026-12-08T21:15",
+    "tz": "Asia/Shanghai",
+    "humidity": 83,
+    "wind": 10.8,
+    "feels": 6.7,
+    "message": null,
+    "keys": [
+      "time",
+      "interval",
+      "temperature_2m",
+      "relative_humidity_2m",
+      "apparent_temperature",
+      "weather_code",
+      "wind_speed_10m"
+    ]
+  },
+  {
+    "city": "Beijing",
+    "status": 200,
+    "temp": -4.6,
+    "code_w": 3,
+    "time": "2026-12-08T21:15",
+    "tz": "Asia/Shanghai",
+    "humidity": 45,
+    "wind": 5.7,
+    "feels": -9,
+    "message": null,
+    "keys": [
+      "time",
+      "interval",
+      "temperature_2m",
+      "relative_humidity_2m",
+      "apparent_temperature",
+      "weather_code",
+      "wind_speed_10m"
+    ]
+  },
+  {
+    "city": "Guangzhou",
+    "status": 200,
+    "temp": 23.5,
+    "code_w": 51,
+    "time": "2026-12-08T21:15",
+    "tz": "Asia/Shanghai",
+    "humidity": 99,
+    "wind": 4.6,
+    "feels": 28.4,
+    "message": null,
+    "keys": [
+      "time",
+      "interval",
+      "temperature_2m",
+      "relative_humidity_2m",
+      "apparent_temperature",
+      "weather_code",
+      "wind_speed_10m"
+    ]
+  },
+  {
+    "city": "Chengdu",
+    "status": 200,
+    "temp": 9.1,
+    "code_w": 51,
+    "time": "2026-12-08T21:15",
+    "tz": "Asia/Shanghai",
+    "humidity": 63,
+    "wind": 7.4,
+    "feels": 6.3,
+    "message": null,
+    "keys": [
+      "time",
+      "interval",
+      "temperature_2m",
+      "relative_humidity_2m",
+      "apparent_temperature",
+      "weather_code",
+      "wind_speed_10m"
+    ]
+  },
+  {
+    "city": "Shenzhen",
+    "status": 200,
+    "temp": 24.4,
+    "code_w": 3,
+    "time": "2026-12-08T21:15",
+    "tz": "Asia/Shanghai",
+    "humidity": 95,
+    "wind": 7.9,
+    "feels": 29,
+    "message": null,
+    "keys": [
+      "time",
+      "interval",
+      "temperature_2m",
+      "relative_humidity_2m",
+      "apparent_temperature",
+      "weather_code",
+      "wind_speed_10m"
+    ]
+  },
+  {
+    "city": "Hong Kong",
+    "status": 200,
+    "temp": 23.6,
+    "code_w": 1,
+    "time": "2026-12-08T21:15",
+    "tz": "Asia/Hong_Kong",
+    "humidity": 99,
+    "wind": 5.6,
+    "feels": 28.5,
+    "message": null,
+    "keys": [
+      "time",
+      "interval",
+      "temperature_2m",
+      "relative_humidity_2m",
+      "apparent_temperature",
+      "weather_code",
+      "wind_speed_10m"
+    ]
+  }
+]

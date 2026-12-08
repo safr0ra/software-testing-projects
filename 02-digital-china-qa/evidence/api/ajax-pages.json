@@ -1,0 +1,99 @@
+[
+  {
+    "requestPage": "2",
+    "http": 200,
+    "success": true,
+    "message": "",
+    "returnedPage": 2,
+    "pages": 4,
+    "has_more": true,
+    "itemCount": 3,
+    "titles": [
+      "Movable type",
+      "Sericulture",
+      "Zhang Heng’s seismoscope"
+    ],
+    "topics": [
+      "Art",
+      "Symbol",
+      "Invention"
+    ],
+    "fieldsOk": true
+  },
+  {
+    "requestPage": "3",
+    "http": 200,
+    "success": true,
+    "message": "",
+    "returnedPage": 3,
+    "pages": 4,
+    "has_more": true,
+    "itemCount": 3,
+    "titles": [
+      "The Grand Canal",
+      "Jingdezhen porcelain",
+      "Dragon Boat Festival"
+    ],
+    "topics": [
+      "Architecture",
+      "Art",
+      "Festival"
+    ],
+    "fieldsOk": true
+  },
+  {
+    "requestPage": "4",
+    "http": 200,
+    "success": true,
+    "message": "No further notes in this archive.",
+    "returnedPage": 4,
+    "pages": 4,
+    "has_more": false,
+    "itemCount": 3,
+    "titles": [
+      "Mid-Autumn and the moon",
+      "The terracotta army",
+      "Confucius and the exams"
+    ],
+    "topics": [
+      "Festival",
+      "History",
+      "History"
+    ],
+    "fieldsOk": true
+  },
+  {
+    "requestPage": "5",
+    "http": 200,
+    "success": true,
+    "message": "No further notes in this archive.",
+    "returnedPage": 5,
+    "pages": 4,
+    "has_more": false,
+    "itemCount": 0,
+    "titles": [],
+    "topics": [],
+    "fieldsOk": null
+  },
+  {
+    "requestPage": "-1",
+    "http": 200,
+    "success": true,
+    "message": "",
+    "returnedPage": 1,
+    "pages": 4,
+    "has_more": true,
+    "itemCount": 3,
+    "titles": [
+      "The magnetic compass",
+      "Paper as a writing surface",
+      "Gunpowder"
+    ],
+    "topics": [
+      "Invention",
+      "Invention",
+      "Invention"
+    ],
+    "fieldsOk": true
+  }
+]

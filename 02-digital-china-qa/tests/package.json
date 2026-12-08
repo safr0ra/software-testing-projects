@@ -1,0 +1,12 @@
+{
+  "name": "digital-china-qa",
+  "private": true,
+  "description": "Reproducible Playwright checks for the live Digital China site. Non-destructive.",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.49.1"
+  }
+}

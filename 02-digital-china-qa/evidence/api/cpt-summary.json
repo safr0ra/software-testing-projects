@@ -1,0 +1,435 @@
+{
+  "era": {
+    "status": 200,
+    "totalHeader": "8",
+    "count": 8,
+    "items": [
+      {
+        "id": 40,
+        "slug": "qing",
+        "status": "publish",
+        "type": "era",
+        "title": "Qing",
+        "link": "https://arina.vt25.ee/era/qing/"
+      },
+      {
+        "id": 39,
+        "slug": "ming",
+        "status": "publish",
+        "type": "era",
+        "title": "Ming",
+        "link": "https://arina.vt25.ee/era/ming/"
+      },
+      {
+        "id": 38,
+        "slug": "song",
+        "status": "publish",
+        "type": "era",
+        "title": "Song",
+        "link": "https://arina.vt25.ee/era/song/"
+      },
+      {
+        "id": 37,
+        "slug": "tang",
+        "status": "publish",
+        "type": "era",
+        "title": "Tang",
+        "link": "https://arina.vt25.ee/era/tang/"
+      },
+      {
+        "id": 36,
+        "slug": "han",
+        "status": "publish",
+        "type": "era",
+        "title": "Han",
+        "link": "https://arina.vt25.ee/era/han/"
+      },
+      {
+        "id": 35,
+        "slug": "qin",
+        "status": "publish",
+        "type": "era",
+        "title": "Qin",
+        "link": "https://arina.vt25.ee/era/qin/"
+      },
+      {
+        "id": 34,
+        "slug": "zhou",
+        "status": "publish",
+        "type": "era",
+        "title": "Zhou",
+        "link": "https://arina.vt25.ee/era/zhou/"
+      },
+      {
+        "id": 33,
+        "slug": "shang",
+        "status": "publish",
+        "type": "era",
+        "title": "Shang",
+        "link": "https://arina.vt25.ee/era/shang/"
+      }
+    ],
+    "detailKeys": [
+      "_links",
+      "acf",
+      "class_list",
+      "content",
+      "date",
+      "date_gmt",
+      "excerpt",
+      "featured_media",
+      "guid",
+      "id",
+      "link",
+      "menu_order",
+      "modified",
+      "modified_gmt",
+      "slug",
+      "status",
+      "template",
+      "title",
+      "type"
+    ],
+    "content_keys": [
+      "rendered",
+      "protected"
+    ],
+    "excerpt_keys": [
+      "rendered",
+      "protected"
+    ]
+  },
+  "figure": {
+    "status": 200,
+    "totalHeader": "8",
+    "count": 8,
+    "items": [
+      {
+        "id": 26,
+        "slug": "kangxi",
+        "status": "publish",
+        "type": "figure",
+        "title": "Kangxi Emperor",
+        "link": "https://arina.vt25.ee/figure/kangxi/"
+      },
+      {
+        "id": 25,
+        "slug": "wu-zetian",
+        "status": "publish",
+        "type": "figure",
+        "title": "Wu Zetian",
+        "link": "https://arina.vt25.ee/figure/wu-zetian/"
+      },
+      {
+        "id": 24,
+        "slug": "qin-shi-huang",
+        "status": "publish",
+        "type": "figure",
+        "title": "Qin Shi Huang",
+        "link": "https://arina.vt25.ee/figure/qin-shi-huang/"
+      },
+      {
+        "id": 23,
+        "slug": "confucius",
+        "status": "publish",
+        "type": "figure",
+        "title": "Confucius",
+        "link": "https://arina.vt25.ee/figure/confucius/"
+      },
+      {
+        "id": 22,
+        "slug": "change",
+        "status": "publish",
+        "type": "figure",
+        "title": "Chang’e",
+        "link": "https://arina.vt25.ee/figure/change/"
+      },
+      {
+        "id": 21,
+        "slug": "dragon",
+        "status": "publish",
+        "type": "figure",
+        "title": "Dragon",
+        "link": "https://arina.vt25.ee/figure/dragon/"
+      },
+      {
+        "id": 20,
+        "slug": "nuwa",
+        "status": "publish",
+        "type": "figure",
+        "title": "Nüwa",
+        "link": "https://arina.vt25.ee/figure/nuwa/"
+      },
+      {
+        "id": 19,
+        "slug": "pangu",
+        "status": "publish",
+        "type": "figure",
+        "title": "Pangu",
+        "link": "https://arina.vt25.ee/figure/pangu/"
+      }
+    ],
+    "detailKeys": [
+      "_links",
+      "acf",
+      "class_list",
+      "content",
+      "date",
+      "date_gmt",
+      "excerpt",
+      "featured_media",
+      "figure_type",
+      "guid",
+      "id",
+      "link",
+      "menu_order",
+      "modified",
+      "modified_gmt",
+      "slug",
+      "status",
+      "template",
+      "title",
+      "type"
+    ],
+    "content_keys": [
+      "rendered",
+      "protected"
+    ],
+    "excerpt_keys": [
+      "rendered",
+      "protected"
+    ]
+  },
+  "landmark": {
+    "status": 200,
+    "totalHeader": "6",
+    "count": 6,
+    "items": [
+      {
+        "id": 32,
+        "slug": "potala",
+        "status": "publish",
+        "type": "landmark",
+        "title": "Potala Palace",
+        "link": "https://arina.vt25.ee/landmark/potala/"
+      },
+      {
+        "id": 31,
+        "slug": "li-river",
+        "status": "publish",
+        "type": "landmark",
+        "title": "Li River",
+        "link": "https://arina.vt25.ee/landmark/li-river/"
+      },
+      {
+        "id": 30,
+        "slug": "west-lake",
+        "status": "publish",
+        "type": "landmark",
+        "title": "West Lake",
+        "link": "https://arina.vt25.ee/landmark/west-lake/"
+      },
+      {
+        "id": 29,
+        "slug": "terracotta-army",
+        "status": "publish",
+        "type": "landmark",
+        "title": "Terracotta Army",
+        "link": "https://arina.vt25.ee/landmark/terracotta-army/"
+      },
+      {
+        "id": 28,
+        "slug": "great-wall",
+        "status": "publish",
+        "type": "landmark",
+        "title": "Great Wall",
+        "link": "https://arina.vt25.ee/landmark/great-wall/"
+      },
+      {
+        "id": 27,
+        "slug": "forbidden-city",
+        "status": "publish",
+        "type": "landmark",
+        "title": "Forbidden City",
+        "link": "https://arina.vt25.ee/landmark/forbidden-city/"
+      }
+    ],
+    "detailKeys": [
+      "_links",
+      "acf",
+      "class_list",
+      "content",
+      "date",
+      "date_gmt",
+      "excerpt",
+      "featured_media",
+      "guid",
+      "id",
+      "link",
+      "menu_order",
+      "modified",
+      "modified_gmt",
+      "region",
+      "slug",
+      "status",
+      "template",
+      "title",
+      "type"
+    ],
+    "content_keys": [
+      "rendered",
+      "protected"
+    ],
+    "excerpt_keys": [
+      "rendered",
+      "protected"
+    ]
+  },
+  "nature_place": {
+    "status": 200,
+    "totalHeader": "4",
+    "count": 4,
+    "items": [
+      {
+        "id": 44,
+        "slug": "yangtze",
+        "status": "publish",
+        "type": "nature_place",
+        "title": "Yangtze",
+        "link": "https://arina.vt25.ee/nature_place/yangtze/"
+      },
+      {
+        "id": 43,
+        "slug": "jiuzhaigou",
+        "status": "publish",
+        "type": "nature_place",
+        "title": "Jiuzhaigou",
+        "link": "https://arina.vt25.ee/nature_place/jiuzhaigou/"
+      },
+      {
+        "id": 42,
+        "slug": "zhangjiajie",
+        "status": "publish",
+        "type": "nature_place",
+        "title": "Zhangjiajie",
+        "link": "https://arina.vt25.ee/nature_place/zhangjiajie/"
+      },
+      {
+        "id": 41,
+        "slug": "huangshan",
+        "status": "publish",
+        "type": "nature_place",
+        "title": "Huangshan",
+        "link": "https://arina.vt25.ee/nature_place/huangshan/"
+      }
+    ],
+    "detailKeys": [
+      "_links",
+      "acf",
+      "class_list",
+      "content",
+      "date",
+      "date_gmt",
+      "excerpt",
+      "featured_media",
+      "guid",
+      "id",
+      "link",
+      "menu_order",
+      "modified",
+      "modified_gmt",
+      "slug",
+      "status",
+      "template",
+      "title",
+      "type"
+    ],
+    "content_keys": [
+      "rendered",
+      "protected"
+    ],
+    "excerpt_keys": [
+      "rendered",
+      "protected"
+    ]
+  },
+  "clothing": {
+    "status": 200,
+    "totalHeader": "5",
+    "count": 5,
+    "items": [
+      {
+        "id": 49,
+        "slug": "qipao",
+        "status": "publish",
+        "type": "clothing",
+        "title": "Qipao",
+        "link": "https://arina.vt25.ee/garment/qipao/"
+      },
+      {
+        "id": 48,
+        "slug": "magua",
+        "status": "publish",
+        "type": "clothing",
+        "title": "Magua",
+        "link": "https://arina.vt25.ee/garment/magua/"
+      },
+      {
+        "id": 47,
+        "slug": "ming-robe",
+        "status": "publish",
+        "type": "clothing",
+        "title": "Ming round-collar robe",
+        "link": "https://arina.vt25.ee/garment/ming-robe/"
+      },
+      {
+        "id": 46,
+        "slug": "ruqun",
+        "status": "publish",
+        "type": "clothing",
+        "title": "Tang ruqun",
+        "link": "https://arina.vt25.ee/garment/ruqun/"
+      },
+      {
+        "id": 45,
+        "slug": "shenyi",
+        "status": "publish",
+        "type": "clothing",
+        "title": "Shenyi",
+        "link": "https://arina.vt25.ee/garment/shenyi/"
+      }
+    ],
+    "detailKeys": [
+      "_links",
+      "acf",
+      "class_list",
+      "content",
+      "date",
+      "date_gmt",
+      "dynasty",
+      "excerpt",
+      "featured_media",
+      "garment_gender",
+      "garment_status",
+      "guid",
+      "id",
+      "link",
+      "menu_order",
+      "modified",
+      "modified_gmt",
+      "slug",
+      "status",
+      "template",
+      "title",
+      "type"
+    ],
+    "content_keys": [
+      "rendered",
+      "protected"
+    ],
+    "excerpt_keys": [
+      "rendered",
+      "protected"
+    ]
+  }
+}
